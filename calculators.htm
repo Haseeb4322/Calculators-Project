@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rj Calculators</title>
+    <link rel="stylesheet" href="calculators.css">
+</head>
+<body>
+    <!-- Nav Bar -->
+    <nav>
+        <img src="./src/logoReal.png" alt="Rj Calculators Logo">
+        <h1>Rj Calculators</h1>
+        <select onchange="window.location.hash = this.value">
+            <option value="#loan">Loan Calculator</option>
+            <option value="#interest">Interest Calculator</option>
+            <option value="#investment">Investment Calculator</option>
+            <option value="#finance">Finance Calculator</option>
+            <option value="#incomeTax">Income Tax Calculator</option>
+            <option value="#salary">Salary Calculator</option>
+            <option value="#salesTax">Sales Tax Calculator</option>
+        </select>
+    </nav>
+
+    <!-- Loan Calculator -->
+    <section id="loan">
+        <h2>Loan Calculator</h2>
+        <form id="loanForm">
+            <label>Loan Amount: 
+                <input type="number" id="loanAmount" step="0.01"></label>
+                <br>
+            <label>Interest Rate (%): 
+                <input type="number" id="loanRate" step="0.01"></label>
+                <br>
+            <label>Term (years): 
+                <input type="number" id="loanTerm"></label>
+                <br>
+            <button type="button" onclick="calculateLoan()">Calculate</button>
+        </form>
+        <div id="loanResult"></div>
+    </section>
+
+    <!-- Interest Calculator -->
+    <section id="interest">
+        <h2>Interest Calculator</h2>
+        <form id="interestForm">
+            <label>Principal: 
+                <input type="number" id="principal" step="0.01"></label>
+                <br>
+            <label>Rate (%): 
+                <input type="number" id="interestRate" step="0.01"></label>
+                <br>
+            <label>Time (years): 
+                <input type="number" id="time" step="0.01"></label>
+                <br>
+            <button type="button" onclick="calculateInterest()">Calculate</button>
+        </form>
+        <div id="interestResult"></div>
+    </section>
+
+    <!-- Investment Calculator -->
+    <section id="investment">
+        <h2>Investment Calculator</h2>
+        <form id="investmentForm">
+            <label>Principal: 
+                <input type="number" id="invPrincipal" step="0.01"></label>
+                <br>
+            <label>Rate (%): 
+                <input type="number" id="invRate" step="0.01"></label>
+                <br>
+            <label>Time (years): 
+                <input type="number" id="invTime"></label>
+                <br>
+            <label>Compounded (times/year): 
+                <input type="number" id="invCompound" value="1"></label>
+                <br>
+            <button type="button" onclick="calculateInvestment()">Calculate</button>
+        </form>
+        <div id="investmentResult"></div>
+    </section>
+
+    <!-- Finance Calculator -->
+    <section id="finance">
+        <h2>Finance Calculator</h2>
+        <form id="financeForm">
+            <label>Principal: 
+                <input type="number" id="finPrincipal" step="0.01"></label>
+                <br>
+            <label>Rate (%): 
+                <input type="number" id="finRate" step="0.01"></label>
+                <br>
+            <label>Time (years): 
+                <input type="number" id="finTime"></label>
+                <br>
+            <label>Compounded (times/year): 
+                <input type="number" id="finCompound" value="1"></label><br>
+            <button type="button" onclick="calculateFinance()">Calculate</button>
+        </form>
+        <div id="financeResult"></div>
+    </section>
+
+    <!-- Income Tax Calculator -->
+    <section id="incomeTax">
+        <h2>Income Tax Calculator</h2>
+        <form id="incomeTaxForm">
+            <label>Annual Income: 
+                <input type="number" id="annualIncome" step="0.01"></label>
+                <br>
+            <button type="button" onclick="calculateIncomeTax()">Calculate</button>
+        </form>
+        <div id="incomeTaxResult"></div>
+    </section>
+
+    <!-- Salary Calculator -->
+    <section id="salary">
+        <h2>Salary Calculator</h2>
+        <form id="salaryForm">
+            <label>Gross Salary: 
+                <input type="number" id="grossSalary" step="0.01"></label>
+                <br>
+            <label>Deductions: 
+                <input type="number" id="deductions" step="0.01"></label>
+                <br>
+            <button type="button" onclick="calculateSalary()">Calculate</button>
+        </form>
+        <div id="salaryResult"></div>
+    </section>
+
+    <!-- Sales Tax Calculator -->
+    <section id="salesTax">
+        <h2>Sales Tax Calculator</h2>
+        <form id="salesTaxForm">
+            <label>Amount: 
+                <input type="number" id="amount" step="0.01"></label>
+                <br>
+            <label>Tax Rate (%): 
+                <input type="number" id="taxRate" step="0.01"></label>
+                <br>
+            <button type="button" onclick="calculateSalesTax()">Calculate</button>
+        </form>
+        <div id="salesTaxResult"></div>
+    </section>
+
+    <script src="calculators.js"></script>
+</body>
+</html>

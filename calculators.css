@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: blue;
+    border-bottom: 1px solid white;
+}
+nav img {
+    height: 50px;
+    width: auto;
+}
+nav h1 {
+    margin: 0;
+}
+
+nav select {
+    padding: 10px;
+    font-size: 16px;
+}
+section {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+button {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: red;
+}
+div[id$="Result"] {
+    margin-top: 20px;
+    font-weight: bold;
+}
